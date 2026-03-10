@@ -1,6 +1,7 @@
 package com.nao7016.smoothStone;
 
 import com.nao7016.smoothStone.Block.InitBlock;
+
 import cpw.mods.fml.common.event.FMLInitializationEvent;
 import cpw.mods.fml.common.event.FMLPostInitializationEvent;
 import cpw.mods.fml.common.event.FMLPreInitializationEvent;
@@ -12,7 +13,7 @@ public class CommonProxy {
     // GameRegistry." (Remove if not needed)
     public void preInit(FMLPreInitializationEvent event) {
         InitBlock.init();
-        //Config.syncConfig(event.getSuggestedConfigurationFile());
+        // Config.syncConfig(event.getSuggestedConfigurationFile());
     }
 
     // load "Do your mod setup. Build whatever data structures you care about. Register recipes." (Remove if not needed)

@@ -1,10 +1,12 @@
 package com.nao7016.smoothStone.Block;
 
-import cpw.mods.fml.common.registry.GameRegistry;
 import net.minecraft.block.Block;
 import net.minecraftforge.oredict.OreDictionary;
 
+import cpw.mods.fml.common.registry.GameRegistry;
+
 public class InitBlock {
+
     public static Block smoothStone = new BlockSmoothStone();
 
     public static void init() {
