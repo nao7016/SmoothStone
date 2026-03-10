@@ -14,7 +14,9 @@ import cpw.mods.fml.common.event.FMLServerStartingEvent;
     modid = SmoothStone.MODID,
     version = Tags.VERSION,
     name = SmoothStone.MODNAME,
-    acceptedMinecraftVersions = "[1.7.10]")
+    acceptedMinecraftVersions = "[1.7.10]",
+    dependencies = "required-after:Forge@[10.13.4.1614,);"
+)
 public class SmoothStone {
 
     public static final String MODID = "smoothstone";
